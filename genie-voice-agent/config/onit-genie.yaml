@@ -1,0 +1,39 @@
+# ============================================================
+# OnIt configuration — Genie Voice Agent (Mac)
+# Project-specific configuration. Does not modify global OnIt.
+# ============================================================
+
+verbose: false
+timeout: 600
+
+# Isolated working directory for this project.
+data_path: /Users/yannamii/Downloads/genie-voice-agent/.onit-data
+
+# ============================================================
+# MCP servers
+# ============================================================
+
+mcp:
+  servers:
+
+    # Prompt templates and instruction generation
+    - name: PromptsMCPServer
+      url: http://127.0.0.1:18200/sse
+      enabled: true
+
+    # Local tools and project reference documents
+    - name: ToolsLocalMCPServer
+      transport: stdio
+      module: tasks.tools
+      profile: local
+      enabled: true
+      options:
+        profile: local
+        documents_path: /Users/yannamii/Downloads/genie-voice-agent/mac/rag_docs/me4
+
+    # External tools, including web search
+    - name: ToolsNetMCPServer
+      url: http://127.0.0.1:18201/sse
+      enabled: true
+      options:
+        profile: net

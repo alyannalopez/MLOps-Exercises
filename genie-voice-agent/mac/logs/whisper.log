@@ -1,0 +1,26 @@
+2026-12-05 03:32:08,291 [whisper_server] INFO loading mlx-whisper model mlx-community/whisper-small-mlx-q4 ...
+2026-12-05 03:32:08,597 [httpx2] INFO HTTP Request: GET https://huggingface.co/api/models/mlx-community/whisper-small-mlx-q4/revision/main "HTTP/1.1 200 OK"
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 2941.82it/s]
+2026-12-05 03:32:09,585 [whisper_server] INFO whisper ready
+2026-12-05 03:32:09,587 [whisper_server] INFO whisper_server listening on 0.0.0.0:9002
+2026-12-05 03:32:31,519 [whisper_server] INFO conn from ('192.168.100.131', 41096)
+2026-12-05 03:32:31,524 [whisper_server] INFO got 82176 bytes PCM (2.57 s) from ('192.168.100.131', 41096)
+2026-12-05 03:32:32,030 [whisper_server] INFO done ('192.168.100.131', 41096) -> 'Hi there.'
+2026-12-05 03:32:53,404 [whisper_server] INFO conn from ('192.168.100.131', 42542)
+2026-12-05 03:32:53,426 [whisper_server] INFO got 27904 bytes PCM (0.87 s) from ('192.168.100.131', 42542)
+2026-12-05 03:33:00,583 [whisper_server] INFO done ('192.168.100.131', 42542) -> ''
+2026-12-05 03:33:02,620 [whisper_server] INFO conn from ('192.168.100.131', 34050)
+2026-12-05 03:33:02,645 [whisper_server] INFO got 144640 bytes PCM (4.52 s) from ('192.168.100.131', 34050)
+2026-12-05 03:33:03,309 [whisper_server] INFO done ('192.168.100.131', 34050) -> 'How many 7-eleven branches are there in the Philippines?'
+2026-12-05 03:34:36,236 [whisper_server] INFO conn from ('192.168.100.131', 56268)
+2026-12-05 03:34:36,327 [whisper_server] INFO got 171264 bytes PCM (5.35 s) from ('192.168.100.131', 56268)
+2026-12-05 03:34:45,585 [whisper_server] INFO done ('192.168.100.131', 56268) -> 'How much is the latest G-Cash stocks?'
+2026-12-05 03:35:18,880 [whisper_server] INFO conn from ('192.168.100.131', 60664)
+2026-12-05 03:35:18,902 [whisper_server] INFO got 167168 bytes PCM (5.22 s) from ('192.168.100.131', 60664)
+2026-12-05 03:35:25,191 [whisper_server] INFO done ('192.168.100.131', 60664) -> 'What is the title of the latest Hunger Games movie?'
+2026-12-05 03:36:37,402 [whisper_server] INFO conn from ('192.168.100.131', 59432)
+2026-12-05 03:36:37,410 [whisper_server] INFO got 77056 bytes PCM (2.41 s) from ('192.168.100.131', 59432)
+2026-12-05 03:36:42,439 [whisper_server] INFO done ('192.168.100.131', 59432) -> 'How many units?'
+2026-12-05 03:37:03,465 [whisper_server] INFO conn from ('192.168.100.131', 60334)
+2026-12-05 03:37:03,515 [whisper_server] INFO got 178432 bytes PCM (5.58 s) from ('192.168.100.131', 60334)
+2026-12-05 03:37:12,422 [whisper_server] INFO done ('192.168.100.131', 60334) -> 'What is the tuition fee for Bachelor of Science in Applied Intelligence?'
