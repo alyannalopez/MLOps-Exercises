@@ -1,0 +1,50 @@
+# Beshie — Mac Model Server Dependencies
+# Python 3.12, Apple Silicon (M-series)
+# Install in a SEPARATE venv from the Pi app:
+#   python -m venv .venv-mac && .venv-mac/bin/pip install -r requirements-mac.txt
+#
+# These packages run on the Mac, NOT on the Raspberry Pi.
+# The Pi communicates with this server over HTTP (port 8300).
+
+# ASR (Whisper via MLX)
+mlx-whisper==0.4.3
+mlx==0.32.4
+mlx-metal==0.32.4
+
+# TTS (Kokoro)
+kokoro==0.9.4
+kokoro-onnx==0.6.1
+onnxruntime==1.31.1
+
+# Embeddings (for RAG)
+sentence-transformers>=2.7.0
+torch>=2.2.0
+
+# Reranker
+transformers>=4.38.0
+
+# Vision (configurable VLM — uncomment when selected)
+# llava-hf[transformers]>=0.8.0
+# accelerate>=0.28.0
+
+# OCR
+paddleocr>=2.7.0
+paddlepaddle>=2.6.0
+pytesseract>=0.3.10
+Pillow>=10.0.0
+
+# Document parsing (complex PDFs)
+docling>=2.0.0
+
+# Server
+fastapi==0.165.0
+uvicorn==0.54.0
+python-multipart>=0.0.9
+aiofiles==25.1.0
+soundfile==0.14.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic==2.14.4
+structlog>=24.1.0
+numpy==2.5.4

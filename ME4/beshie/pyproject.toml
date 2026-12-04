@@ -1,0 +1,29 @@
+[project]
+name = "beshie"
+version = "0.1.0"
+description = "Full-duplex multimodal RAG voice agent for Raspberry Pi 4"
+requires-python = ">=3.12,<3.13"
+license = {text = "MIT"}
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[tool.setuptools.packages.find]
+include = ["app*", "model_server*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+markers = [
+    "live: tests that call real external APIs (OpenRouter vision); excluded from the default run",
+]
+addopts = "-m \"not live\""
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.mypy]
+python_version = "3.12"
+strict = true

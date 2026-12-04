@@ -1,0 +1,49 @@
+# Beshie — Raspberry Pi 4 Runtime Dependencies
+# Python 3.12, ARM64 (Raspberry Pi OS / Debian)
+# Install: pip install -r requirements-pi.txt
+#
+# These are the ONLY packages needed on the Pi at runtime.
+# Heavy ML/inference packages (Whisper, Kokoro, PaddleOCR, Docling,
+# sentence-transformers, torch) live on the Mac model server.
+
+# Voice pipeline (core)
+pipecat-ai[openrouter,audio,silero,smart-turn]==1.15.0
+onnxruntime==1.32.0
+sounddevice==0.5.6
+numpy==2.5.5
+
+# MCP server
+mcp==2.3.0
+mcp-types==2.3.0
+
+# LLM / HTTP client
+httpx==0.28.1
+openai==3.57.0
+
+# Vector DB + retrieval (Pi-side, lightweight)
+qdrant-client>=1.9.0
+rank-bm25>=0.2.2
+
+# Document parsing (lightweight, Pi-side)
+pymupdf>=1.24.0
+python-docx>=1.1.0
+openpyxl>=3.1.0
+python-pptx>=0.6.23
+beautifulsoup4>=4.12.0
+lxml>=5.1.0
+trafilatura>=1.12.0
+
+# Web research
+ddgs>=7.0.0
+
+# WebSocket server (M1-D)
+websockets==17.4
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic==2.14.4
+pydantic-settings>=2.2.0
+structlog>=24.1.0
+aiofiles==25.1.0
