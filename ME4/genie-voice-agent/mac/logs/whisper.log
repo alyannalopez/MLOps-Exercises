@@ -1,32 +1,32 @@
-2026-12-05 03:32:08,291 [whisper_server] INFO loading mlx-whisper model mlx-community/whisper-small-mlx-q4 ...
-2026-12-05 03:32:08,597 [httpx2] INFO HTTP Request: GET https://huggingface.co/api/models/mlx-community/whisper-small-mlx-q4/revision/main "HTTP/1.1 200 OK"
-Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 2941.82it/s]
-2026-12-05 03:32:09,585 [whisper_server] INFO whisper ready
-2026-12-05 03:32:09,587 [whisper_server] INFO whisper_server listening on 0.0.0.0:9002
-2026-12-05 03:32:31,519 [whisper_server] INFO conn from ('192.168.100.131', 41096)
-2026-12-05 03:32:31,524 [whisper_server] INFO got 82176 bytes PCM (2.57 s) from ('192.168.100.131', 41096)
-2026-12-05 03:32:32,030 [whisper_server] INFO done ('192.168.100.131', 41096) -> 'Hi there.'
-2026-12-05 03:32:53,404 [whisper_server] INFO conn from ('192.168.100.131', 42542)
-2026-12-05 03:32:53,426 [whisper_server] INFO got 27904 bytes PCM (0.87 s) from ('192.168.100.131', 42542)
-2026-12-05 03:33:00,583 [whisper_server] INFO done ('192.168.100.131', 42542) -> ''
-2026-12-05 03:33:02,620 [whisper_server] INFO conn from ('192.168.100.131', 34050)
-2026-12-05 03:33:02,645 [whisper_server] INFO got 144640 bytes PCM (4.52 s) from ('192.168.100.131', 34050)
-2026-12-05 03:33:03,309 [whisper_server] INFO done ('192.168.100.131', 34050) -> 'How many 7-eleven branches are there in the Philippines?'
-2026-12-05 03:34:36,236 [whisper_server] INFO conn from ('192.168.100.131', 56268)
-2026-12-05 03:34:36,327 [whisper_server] INFO got 171264 bytes PCM (5.35 s) from ('192.168.100.131', 56268)
-2026-12-05 03:34:45,585 [whisper_server] INFO done ('192.168.100.131', 56268) -> 'How much is the latest G-Cash stocks?'
-2026-12-05 03:35:18,880 [whisper_server] INFO conn from ('192.168.100.131', 60664)
-2026-12-05 03:35:18,902 [whisper_server] INFO got 167168 bytes PCM (5.22 s) from ('192.168.100.131', 60664)
-2026-12-05 03:35:25,191 [whisper_server] INFO done ('192.168.100.131', 60664) -> 'What is the title of the latest Hunger Games movie?'
-2026-12-05 03:36:37,402 [whisper_server] INFO conn from ('192.168.100.131', 59432)
-2026-12-05 03:36:37,410 [whisper_server] INFO got 77056 bytes PCM (2.41 s) from ('192.168.100.131', 59432)
-2026-12-05 03:36:42,439 [whisper_server] INFO done ('192.168.100.131', 59432) -> 'How many units?'
-2026-12-05 03:37:03,465 [whisper_server] INFO conn from ('192.168.100.131', 60334)
-2026-12-05 03:37:03,515 [whisper_server] INFO got 178432 bytes PCM (5.58 s) from ('192.168.100.131', 60334)
-2026-12-05 03:37:12,422 [whisper_server] INFO done ('192.168.100.131', 60334) -> 'What is the tuition fee for Bachelor of Science in Applied Intelligence?'
-2026-12-05 03:44:27,386 [whisper_server] INFO conn from ('192.168.100.131', 40876)
-2026-12-05 03:44:27,396 [whisper_server] INFO got 27904 bytes PCM (0.87 s) from ('192.168.100.131', 40876)
-2026-12-05 03:44:33,688 [whisper_server] INFO done ('192.168.100.131', 40876) -> 'you'
-2026-12-05 03:46:45,327 [whisper_server] INFO conn from ('192.168.100.131', 56060)
-2026-12-05 03:46:45,350 [whisper_server] INFO got 29952 bytes PCM (0.94 s) from ('192.168.100.131', 56060)
-2026-12-05 03:46:50,389 [whisper_server] INFO done ('192.168.100.131', 56060) -> ''
+2026-12-05 05:28:55,022 [whisper_server] INFO loading mlx-whisper model mlx-community/whisper-small-mlx-q4 ...
+2026-12-05 05:28:55,310 [httpx2] INFO HTTP Request: GET https://huggingface.co/api/models/mlx-community/whisper-small-mlx-q4/revision/main "HTTP/1.1 200 OK"
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 3117.86it/s]
+2026-12-05 05:28:56,215 [whisper_server] INFO whisper ready
+2026-12-05 05:28:56,215 [whisper_server] INFO whisper_server listening on 0.0.0.0:9002
+2026-12-05 05:29:47,079 [whisper_server] INFO conn from ('192.168.100.131', 58600)
+2026-12-05 05:29:47,084 [whisper_server] INFO got 49408 bytes PCM (1.54 s) from ('192.168.100.131', 58600)
+2026-12-05 05:29:47,504 [whisper_server] INFO done ('192.168.100.131', 58600) -> ''
+2026-12-05 05:29:54,876 [whisper_server] INFO conn from ('192.168.100.131', 59392)
+2026-12-05 05:29:54,902 [whisper_server] INFO got 147712 bytes PCM (4.62 s) from ('192.168.100.131', 59392)
+2026-12-05 05:29:55,516 [whisper_server] INFO done ('192.168.100.131', 59392) -> 'How many 7-eleven branches are there in the Philippines?'
+2026-12-05 05:31:36,897 [whisper_server] INFO conn from ('192.168.100.131', 55180)
+2026-12-05 05:31:36,926 [whisper_server] INFO got 27904 bytes PCM (0.87 s) from ('192.168.100.131', 55180)
+2026-12-05 05:31:41,889 [whisper_server] INFO done ('192.168.100.131', 55180) -> ''
+2026-12-05 05:31:54,378 [whisper_server] INFO conn from ('192.168.100.131', 33310)
+2026-12-05 05:31:54,399 [whisper_server] INFO got 152832 bytes PCM (4.78 s) from ('192.168.100.131', 33310)
+2026-12-05 05:31:55,160 [whisper_server] INFO done ('192.168.100.131', 33310) -> 'how many unique products are recorded in the inventory?'
+2026-12-05 05:33:14,084 [whisper_server] INFO conn from ('192.168.100.131', 57212)
+2026-12-05 05:33:14,099 [whisper_server] INFO got 132352 bytes PCM (4.14 s) from ('192.168.100.131', 57212)
+2026-12-05 05:33:20,405 [whisper_server] INFO done ('192.168.100.131', 57212) -> 'What subjects are taken during the first year?'
+2026-12-05 05:34:44,976 [whisper_server] INFO conn from ('192.168.100.131', 38306)
+2026-12-05 05:34:45,092 [whisper_server] INFO got 142592 bytes PCM (4.46 s) from ('192.168.100.131', 38306)
+2026-12-05 05:34:58,928 [whisper_server] INFO done ('192.168.100.131', 38306) -> 'What are the graduation requirements stated in the curriculum?'
+2026-12-05 05:36:14,735 [whisper_server] INFO conn from ('192.168.100.131', 37672)
+2026-12-05 05:36:14,770 [whisper_server] INFO got 336128 bytes PCM (10.50 s) from ('192.168.100.131', 37672)
+2026-12-05 05:36:21,151 [whisper_server] INFO done ('192.168.100.131', 37672) -> 'Okay, thanks. Can you identify any potential inventory management problems based on the available data of the mighty mar'
+2026-12-05 05:38:27,633 [whisper_server] INFO conn from ('192.168.100.131', 56848)
+2026-12-05 05:38:27,653 [whisper_server] INFO got 325888 bytes PCM (10.18 s) from ('192.168.100.131', 56848)
+2026-12-05 05:38:34,574 [whisper_server] INFO done ('192.168.100.131', 56848) -> "Okay, that's great. Now, can you tell me which positions appear to have supervisory or management responsibilities in th"
+2026-12-05 05:39:14,490 [whisper_server] INFO conn from ('192.168.100.131', 56184)
+2026-12-05 05:39:14,531 [whisper_server] INFO got 28928 bytes PCM (0.90 s) from ('192.168.100.131', 56184)
+2026-12-05 05:39:21,488 [whisper_server] INFO done ('192.168.100.131', 56184) -> 'you'

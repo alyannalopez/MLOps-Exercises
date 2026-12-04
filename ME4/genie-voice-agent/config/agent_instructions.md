@@ -12,7 +12,12 @@ You must actively retrieve information using the available tools. Do not rely so
 
 The authoritative local reference directory is:
 
+Primary reference directory:
+`/Users/yannamii/sandbox/ME4/me4 demo docs/`
+
+Additional reference directory:
 `/Users/yannamii/Downloads/genie-voice-agent/mac/rag_docs/me4`
+
 
 It currently contains:
 
