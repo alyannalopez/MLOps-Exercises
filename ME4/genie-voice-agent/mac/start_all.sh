@@ -67,9 +67,33 @@ if ! command -v "$ONIT_BIN" >/dev/null 2>&1; then
   exit 1
 fi
 
+# ---- Generate project-specific OnIt runtime configuration -----------------
+PROJECT_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
+
+ONIT_PYTHON="${ONIT_PYTHON:-/opt/miniconda3/envs/onit/bin/python}"
+ONIT_PROJECT_CONFIG="$PROJECT_DIR/config/onit-genie.yaml"
+ONIT_INSTRUCTIONS="$PROJECT_DIR/config/agent_instructions.md"
+ONIT_RUNTIME_CONFIG="$PROJECT_DIR/.onit-data/onit-genie.runtime.yaml"
+
+if [[ ! -x "$ONIT_PYTHON" ]]; then
+  echo "[mac] ERROR: OnIt Python interpreter not found: $ONIT_PYTHON" >&2
+  exit 1
+fi
+
+if [[ ! -f "$ONIT_PROJECT_CONFIG" || ! -f "$ONIT_INSTRUCTIONS" ]]; then
+  echo "[mac] ERROR: Project OnIt configuration or instructions file is missing." >&2
+  exit 1
+fi
+
+echo "[mac] generating project-specific OnIt configuration..."
+
+"$ONIT_PYTHON" "$SCRIPT_DIR/build_onit_config.py"
+
+echo "[mac] runtime configuration: $ONIT_RUNTIME_CONFIG"
+
 # ---- 1. start onit serve a2a -----------------------------------------------
 echo "[mac] starting onit serve a2a --port $ONIT_PORT (binary: $ONIT_BIN)"
-"$ONIT_BIN" serve a2a --port "$ONIT_PORT" >"$LOG_DIR/a2a.log" 2>&1 &
+"$ONIT_BIN" --config "$ONIT_RUNTIME_CONFIG" serve a2a --port "$ONIT_PORT" >"$LOG_DIR/a2a.log" 2>&1 &
 A2A_PID=$!
 echo "[mac] onit a2a pid=$A2A_PID"
 
