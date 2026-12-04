@@ -1,0 +1,36 @@
+# Mac host dependencies - Genie Voice Agent
+# Install into .venv_mac via venv_setup.sh
+#
+# Apple Silicon only. mlx-whisper and mlx-audio pull mlx automatically.
+# Works on Python 3.11, 3.12, 3.13, and 3.14 (mlx-whisper and mlx-audio
+# ship py3-none-any wheels; mlx itself has cpXYZ macOS arm64 wheels).
+
+# --- MLX inference stack ---
+mlx>=0.22.0
+mlx-whisper>=0.4.0          # latest is 0.4.3 as of 2026-12
+mlx-audio>=0.6.0            # latest is 0.6.9; KokoroPipeline lives here
+misaki>=0.7                 # NOT declared by mlx-audio; required by KokoroPipeline
+                            # NOTE: use plain 'misaki', NOT 'misaki[en]'.
+                            # The [en] extra pulls in spacy -> thinc -> blis,
+                            # which fails to compile on Python 3.13/3.14.
+                            # The base package includes misaki.en with trf=False
+                            # (dictionary + rule-based G2P), which is what
+                            # mlx-audio's KokoroPipeline actually uses.
+num2words>=0.5.12           # misaki.en imports this unconditionally at line 3,
+                            # but misaki's base package doesn't declare it as a
+                            # dep (packaging bug). Pure Python, no compilation.
+
+# --- Audio I/O ---
+soundfile>=0.12.1
+numpy>=1.26                 # let pip pick a 3.14-compatible build
+
+# --- Server / config ---
+pyyaml>=6.0
+requests>=2.31
+
+# Note: onit itself is NOT installed here. It lives in its own conda env
+# (/opt/miniconda3/envs/onit) and is invoked by start_all.sh as a subprocess.
+# config/mac.yaml already points onit.binary at that absolute path.
+# If you prefer to install onit into .venv_mac instead, add:
+#   onit @ git+https://github.com/yannamii/onit.git@v0.1.5a
+# or whatever the upstream is.

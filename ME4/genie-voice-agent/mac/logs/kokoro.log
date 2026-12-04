@@ -1,0 +1,46 @@
+2026-12-04 22:01:41,051 [kokoro_server] INFO loading mlx-audio Kokoro model prince-canuma/Kokoro-82M ...
+2026-12-04 22:01:41,369 [httpx2] INFO HTTP Request: GET https://huggingface.co/api/models/prince-canuma/Kokoro-82M/revision/main "HTTP/1.1 200 OK"
+Fetching 56 files:   0%|          | 0/56 [00:00<?, ?it/s]Fetching 56 files: 100%|██████████| 56/56 [00:00<00:00, 5189.02it/s]
+2026-12-04 22:01:44,780 [phonemizer] INFO initializing backend espeak-1.52.0
+2026-12-04 22:01:45,453 [kokoro_server] INFO kokoro ready (voice=af_heart, lang=a)
+2026-12-04 22:01:45,454 [kokoro_server] INFO kokoro_server listening on 0.0.0.0:9003
+2026-12-04 22:02:23,481 [kokoro_server] INFO conn from ('192.168.100.131', 45084)
+2026-12-04 22:02:23,484 [kokoro_server] INFO tts request "Yes, I'm here! How can I help you today?\n\n(0.78s · 38.8 tok/s)" from ('192.168.100.131', 45084)
+2026-12-04 22:02:28,021 [phonemizer] WARNING words count mismatch on 100.0% of the lines (1/1)
+2026-12-04 22:02:28,581 [kokoro_server] INFO sent 325200 PCM bytes (6.78 s)
+2026-12-04 22:02:28,582 [kokoro_server] INFO closed ('192.168.100.131', 45084)
+2026-12-04 22:02:44,333 [kokoro_server] INFO conn from ('192.168.100.131', 58966)
+2026-12-04 22:02:44,334 [kokoro_server] INFO tts request 'Angela Ken is a prominent figure in the Philippine entertainment industry, best known as a **television host, actress, and former beauty queen**.\n\nHere are some key facts about her:\n\n*   **Beauty Page' from ('192.168.100.131', 58966)
+2026-12-04 22:02:44,393 [phonemizer] WARNING words count mismatch on 100.0% of the lines (1/1)
+2026-12-04 22:02:44,403 [phonemizer] WARNING words count mismatch on 100.0% of the lines (1/1)
+2026-12-04 22:02:53,190 [kokoro_server] INFO client disconnected mid-stream (barge-in?): [Errno 32] Broken pipe - sent 1095600 bytes so far
+2026-12-04 22:02:53,196 [kokoro_server] INFO closed ('192.168.100.131', 58966)
+2026-12-04 22:03:03,402 [kokoro_server] INFO conn from ('192.168.100.131', 48726)
+2026-12-04 22:03:03,404 [kokoro_server] INFO tts request 'Understood. It looks like my previous information about Angela Ken was incorrect or incomplete regarding what you meant to say.\n\nCould you please clarify what specific detail about Angela Ken you are ' from ('192.168.100.131', 48726)
+2026-12-04 22:03:07,583 [phonemizer] WARNING words count mismatch on 100.0% of the lines (1/1)
+2026-12-04 22:03:11,006 [kokoro_server] INFO client disconnected mid-stream (barge-in?): [Errno 32] Broken pipe - sent 404400 bytes so far
+2026-12-04 22:03:11,026 [kokoro_server] INFO closed ('192.168.100.131', 48726)
+2026-12-04 22:03:19,792 [kokoro_server] INFO conn from ('192.168.100.131', 50510)
+2026-12-04 22:03:19,793 [kokoro_server] INFO tts request "You're welcome! Let me know if there's anything else you'd like to help with.\n\n(1.11s · 47.7 tok/s)" from ('192.168.100.131', 50510)
+2026-12-04 22:03:21,634 [kokoro_server] INFO client disconnected mid-stream (barge-in?): [Errno 32] Broken pipe - sent 0 bytes so far
+2026-12-04 22:03:21,635 [kokoro_server] INFO closed ('192.168.100.131', 50510)
+2026-12-04 22:03:47,071 [kokoro_server] INFO conn from ('192.168.100.131', 46332)
+2026-12-04 22:03:47,074 [kokoro_server] INFO empty request from ('192.168.100.131', 46332)
+2026-12-04 22:03:47,075 [kokoro_server] INFO closed ('192.168.100.131', 46332)
+2026-12-04 22:08:10,615 [kokoro_server] INFO conn from ('192.168.100.131', 54752)
+2026-12-04 22:08:10,619 [kokoro_server] INFO tts request 'Taylor Swift is an American singer-songwriter, record producer, and actress who is widely regarded as one of the most influential and successful musicians of her generation.\n\n**Key highlights:**\n*   *' from ('192.168.100.131', 54752)
+2026-12-04 22:08:18,050 [kokoro_server] INFO client disconnected mid-stream (barge-in?): [Errno 32] Broken pipe - sent 657600 bytes so far
+2026-12-04 22:08:18,087 [kokoro_server] INFO closed ('192.168.100.131', 54752)
+2026-12-04 22:08:21,214 [kokoro_server] INFO conn from ('192.168.100.131', 59670)
+2026-12-04 22:08:21,226 [kokoro_server] INFO tts request "Yes, that's correct. As mentioned, Taylor Swift is a highly acclaimed American singer-songwriter, record producer, and actress.\n\n(1.09s · 59.2 tok/s)" from ('192.168.100.131', 59670)
+2026-12-04 22:08:36,519 [kokoro_server] INFO client disconnected mid-stream (barge-in?): [Errno 32] Broken pipe - sent 0 bytes so far
+2026-12-04 22:08:36,531 [kokoro_server] INFO closed ('192.168.100.131', 59670)
+2026-12-04 22:12:21,618 [kokoro_server] INFO conn from ('192.168.100.131', 48288)
+2026-12-04 22:12:21,620 [kokoro_server] INFO tts request 'Bruno Mars is an American singer, songwriter, dancer, and record producer, born Peter Gene Hernandez on October 8, 1985, in Honolulu, Hawaii. He rose to fame as a member of the group **The Smeezington' from ('192.168.100.131', 48288)
+2026-12-04 22:12:40,376 [kokoro_server] INFO client disconnected mid-stream (barge-in?): [Errno 32] Broken pipe - sent 1260000 bytes so far
+2026-12-04 22:12:40,433 [kokoro_server] INFO closed ('192.168.100.131', 48288)
+2026-12-04 22:12:51,082 [kokoro_server] INFO conn from ('192.168.100.131', 57456)
+2026-12-04 22:12:51,083 [kokoro_server] INFO tts request 'Understood. Let me know if there’s anything else you’d like help with.\n\n(0.74s · 47.9 tok/s)' from ('192.168.100.131', 57456)
+2026-12-04 22:12:57,993 [phonemizer] WARNING words count mismatch on 100.0% of the lines (1/1)
+2026-12-04 22:12:59,494 [kokoro_server] INFO sent 399600 PCM bytes (8.32 s)
+2026-12-04 22:12:59,497 [kokoro_server] INFO closed ('192.168.100.131', 57456)

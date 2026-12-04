@@ -1,0 +1,38 @@
+2026-12-04 22:01:42,931 [whisper_server] INFO loading mlx-whisper model mlx-community/whisper-small-mlx-q4 ...
+2026-12-04 22:01:43,226 [httpx2] INFO HTTP Request: GET https://huggingface.co/api/models/mlx-community/whisper-small-mlx-q4/revision/main "HTTP/1.1 200 OK"
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 1919.15it/s]
+2026-12-04 22:01:44,298 [whisper_server] INFO whisper ready
+2026-12-04 22:01:44,299 [whisper_server] INFO whisper_server listening on 0.0.0.0:9002
+2026-12-04 22:02:20,378 [whisper_server] INFO conn from ('192.168.100.131', 37322)
+2026-12-04 22:02:20,380 [whisper_server] INFO got 47360 bytes PCM (1.48 s) from ('192.168.100.131', 37322)
+2026-12-04 22:02:20,873 [whisper_server] INFO done ('192.168.100.131', 37322) -> ''
+2026-12-04 22:02:22,119 [whisper_server] INFO conn from ('192.168.100.131', 37336)
+2026-12-04 22:02:22,133 [whisper_server] INFO got 58624 bytes PCM (1.83 s) from ('192.168.100.131', 37336)
+2026-12-04 22:02:22,484 [whisper_server] INFO done ('192.168.100.131', 37336) -> 'Hello are you there?'
+2026-12-04 22:02:34,756 [whisper_server] INFO conn from ('192.168.100.131', 59568)
+2026-12-04 22:02:34,758 [whisper_server] INFO got 27904 bytes PCM (0.87 s) from ('192.168.100.131', 59568)
+2026-12-04 22:02:36,731 [whisper_server] INFO done ('192.168.100.131', 59568) -> ''
+2026-12-04 22:02:36,749 [whisper_server] INFO conn from ('192.168.100.131', 59570)
+2026-12-04 22:02:36,776 [whisper_server] INFO got 109824 bytes PCM (3.43 s) from ('192.168.100.131', 59570)
+2026-12-04 22:02:37,177 [whisper_server] INFO done ('192.168.100.131', 59570) -> 'Can you tell me who Angela Ken is?'
+2026-12-04 22:02:55,890 [whisper_server] INFO conn from ('192.168.100.131', 39022)
+2026-12-04 22:02:55,896 [whisper_server] INFO got 107776 bytes PCM (3.37 s) from ('192.168.100.131', 39022)
+2026-12-04 22:03:01,322 [whisper_server] INFO done ('192.168.100.131', 39022) -> "No, Angela can't..."
+2026-12-04 22:03:11,249 [whisper_server] INFO conn from ('192.168.100.131', 52406)
+2026-12-04 22:03:11,268 [whisper_server] INFO got 63744 bytes PCM (1.99 s) from ('192.168.100.131', 52406)
+2026-12-04 22:03:18,465 [whisper_server] INFO done ('192.168.100.131', 52406) -> 'Thank you.'
+2026-12-04 22:03:45,284 [whisper_server] INFO conn from ('192.168.100.131', 45928)
+2026-12-04 22:03:45,286 [whisper_server] INFO got 0 bytes PCM (0.00 s) from ('192.168.100.131', 45928)
+2026-12-04 22:03:45,286 [whisper_server] INFO done ('192.168.100.131', 45928) -> ''
+2026-12-04 22:08:00,947 [whisper_server] INFO conn from ('192.168.100.131', 55626)
+2026-12-04 22:08:00,966 [whisper_server] INFO got 100608 bytes PCM (3.14 s) from ('192.168.100.131', 55626)
+2026-12-04 22:08:05,420 [whisper_server] INFO done ('192.168.100.131', 55626) -> 'Who is Taylor Swift?'
+2026-12-04 22:08:18,543 [whisper_server] INFO conn from ('192.168.100.131', 45222)
+2026-12-04 22:08:18,549 [whisper_server] INFO got 69888 bytes PCM (2.18 s) from ('192.168.100.131', 45222)
+2026-12-04 22:08:19,785 [whisper_server] INFO done ('192.168.100.131', 45222) -> "Taylor Swift, isn't it?"
+2026-12-04 22:12:09,268 [whisper_server] INFO conn from ('192.168.100.131', 36084)
+2026-12-04 22:12:09,278 [whisper_server] INFO got 118016 bytes PCM (3.69 s) from ('192.168.100.131', 36084)
+2026-12-04 22:12:13,807 [whisper_server] INFO done ('192.168.100.131', 36084) -> 'Who is Bruno Mars?'
+2026-12-04 22:12:36,665 [whisper_server] INFO conn from ('192.168.100.131', 43096)
+2026-12-04 22:12:36,691 [whisper_server] INFO got 50432 bytes PCM (1.58 s) from ('192.168.100.131', 43096)
+2026-12-04 22:12:50,133 [whisper_server] INFO done ('192.168.100.131', 43096) -> 'Okay you can stop.'
